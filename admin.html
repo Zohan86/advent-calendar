@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Админка — 52 недели</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-mode">
+
+  <div id="login-screen">
+    <div class="login-box">
+      <h1>🛠️</h1>
+      <p>Админ-панель (только для тебя)</p>
+      <input type="password" id="password-input" placeholder="Введи админ-пароль">
+      <button id="login-btn">Войти</button>
+      <p id="login-error" class="error"></p>
+    </div>
+  </div>
+
+  <div id="app" class="hidden">
+    <div id="admin-bar">
+      <span>Ты в админ-режиме. Все 52 недели доступны для предпросмотра.</span>
+      <a href="index.html" style="color:#ffb8d0; margin-left: auto; text-decoration: none;">→ Открыть версию для неё</a>
+    </div>
+
+    <header>
+      <h1 id="title"></h1>
+      <p id="subtitle"></p>
+      <div class="progress" id="progress-block" style="display:none;"></div>
+    </header>
+
+    <main id="grid"></main>
+
+    <div id="modal" class="hidden">
+      <div class="modal-content">
+        <button id="modal-close">×</button>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script-admin.js"></script>
+</body>
+</html>
