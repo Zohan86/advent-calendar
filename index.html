@@ -22,10 +22,18 @@
 
   <!-- Основной контент -->
   <div id="app" class="hidden">
+
+    <!-- Верхняя панель переключения режимов (видна только тебе) -->
+    <div id="admin-bar" class="hidden">
+      <span>Режим просмотра:</span>
+      <button id="btn-her" class="active">Для неё</button>
+      <button id="btn-admin">Для меня (админ)</button>
+    </div>
+
     <header>
       <h1 id="title"></h1>
       <p id="subtitle"></p>
-      <div class="progress">
+      <div class="progress" id="progress-block">
         <span id="progress-text"></span>
         <div class="progress-bar"><div id="progress-fill"></div></div>
       </div>
