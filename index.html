@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>52 недели с тобой 💝</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Экран входа -->
+  <div id="login-screen">
+    <div class="login-box">
+      <h1>💝</h1>
+      <p>Этот сайт только для одной особенной девушки</p>
+      <input type="password" id="password-input" placeholder="Введи пароль">
+      <button id="login-btn">Войти</button>
+      <p id="login-error" class="error"></p>
+    </div>
+  </div>
+
+  <!-- Основной контент -->
+  <div id="app" class="hidden">
+    <header>
+      <h1 id="title"></h1>
+      <p id="subtitle"></p>
+      <div class="progress">
+        <span id="progress-text"></span>
+        <div class="progress-bar"><div id="progress-fill"></div></div>
+      </div>
+    </header>
+
+    <main id="grid"></main>
+
+    <!-- Модальное окно -->
+    <div id="modal" class="hidden">
+      <div class="modal-content">
+        <button id="modal-close">×</button>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
