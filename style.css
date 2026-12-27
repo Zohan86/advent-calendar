@@ -205,3 +205,95 @@ header p { opacity: 0.7; margin-bottom: 25px; }
   header h1 { font-size: 28px; }
   #grid { grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); gap: 8px; }
 }
+/* ===== Панель админа ===== */
+#admin-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  background: rgba(0,0,0,0.3);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+#admin-bar button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+#admin-bar button.active {
+  background: #e94560;
+  border-color: #e94560;
+  font-weight: bold;
+}
+
+/* ===== Ячейки: статусы ===== */
+.cell.future {
+  background: rgba(255,255,255,0.03);
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+.cell.future:hover { transform: none; }
+
+.cell.current {
+  background: linear-gradient(135deg, #e94560, #c62d4a);
+  box-shadow: 0 4px 30px rgba(233, 69, 96, 0.7);
+  animation: pulse 1.8s infinite;
+  border: 2px solid #ffb8d0;
+}
+
+.cell.past {
+  background: rgba(255,255,255,0.12);
+  cursor: pointer;
+}
+
+/* В админ-режиме все ячейки кликабельны */
+body.admin-mode .cell.future {
+  opacity: 0.7;
+  cursor: pointer;
+}
+body.admin-mode .cell.future:hover { transform: scale(1.05); }
+
+/* Бейдж статуса в админ-режиме */
+.cell .badge {
+  position: absolute;
+  bottom: 4px;
+  right: 6px;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgba(0,0,0,0.4);
+}
+.cell .date-label {
+  position: absolute;
+  bottom: 4px;
+  left: 6px;
+  font-size: 9px;
+  opacity: 0.7;
+}
+
+/* Кнопка "Редактировать" в модалке (админ) */
+.admin-edit-btn {
+  display: block;
+  margin-top: 20px;
+  padding: 10px 16px;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #e94560;
+  background: transparent;
+  color: #ffb8d0;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+  text-align: center;
+  box-sizing: border-box;
+}
+.admin-edit-btn:hover { background: rgba(233,69,96,0.2); }
+
+/* Скрываем прогресс в админ-режиме (там другая инфа) */
+body.admin-mode #progress-block { display: none; }
